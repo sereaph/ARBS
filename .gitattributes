@@ -1,0 +1,5 @@
+# 统一换行符：仓库内用 LF，工作区按平台转换
+* text=auto eol=lf
+
+*.png binary
+*.zip binary
